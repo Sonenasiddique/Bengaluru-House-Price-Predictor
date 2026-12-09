@@ -28,7 +28,7 @@ with col1:
     location = st.selectbox("Location", locations)
     area_type = st.selectbox("Area Type", area_types)
     availability = st.selectbox("Availability", availabilities)
-    Bedroom = st.number_input("BHK", min_value=1, max_value=15, value=2)
+    Bedroom = st.number_input("Bedroom", min_value=1, max_value=15, value=2)
 
 with col2:
     total_sqft = st.number_input("Total Sqft", min_value=200, max_value=50000, value=1200)
