@@ -43,7 +43,7 @@ if st.button("Predict Price", type="primary"):
 
     # Fill numeric features
     if "BHK" in input_data.columns:
-        input_data["BHK"] = bhk
+        input_data["BHK"] = Bedroom
     if "total_sqft" in input_data.columns:
         input_data["total_sqft"] = total_sqft
     if "bath" in input_data.columns:
